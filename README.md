@@ -36,3 +36,4 @@ python task_01.py
 - [№28: Տվյալների վիճակագրական վերլուծություն](task_28.py)
 - [№29: Ժամանակային շարքերի վերլուծություն (Time Series Analysis)](task_29.py)
 
+"# pandas-ampopich" 
